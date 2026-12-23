@@ -130,3 +130,5 @@ jupyter notebook credit-score-classification-with-ann.ipynb
 ## Team
 
 Andre Herndon, Ayush Choudhary, Priyanshi Verma, Thor Abbasi and Tathagata Saha, Arizona State University.
+
+Maintained by Tathagata Saha. [Website](https://personal-website-omega-nine-33.vercel.app) · [GitHub](https://github.com/Warlord437)
